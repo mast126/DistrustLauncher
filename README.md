@@ -103,4 +103,3 @@ reviews written about them.
 - **python-a2s** (Source Engine Query protocol for querying servers)
 - **requests** (Steam Web API, checking for updates, and parsing reviews)
 
-Translated with DeepL.com (free version)
